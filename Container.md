@@ -1,0 +1,64 @@
+# The Container
+
+The container is the central piece of the library, it's where the magic is done. It does not rely on any reflection mechanism of any sort, it's just some template tricks!
+
+You could see a simplified header as this:
+
+    struct Container {
+        void instance(std::shared_ptr<T> service = nullptr);
+
+        template<typename T>
+        std::shared_ptr<T> service();
+
+        template<typename T>
+        void callback(T callback);
+
+        virtual void init();
+    }
+
+You have four methods at your disposition
+* instance
+* service
+* callback
+* init
+
+## instance
+Instance basically register an instance of a class configured as "Single". As you can see from the header, you can optionally send it your own instance of the service or, when no instance is sent, the container will instantiate the instance itself. The template parameter is simply the type of your service.
+You can use it this way :
+
+    container->instance<A>();
+    container->instance<B>(make_shared<B>(42));
+
+Here we ask the container to construct and register the service A. Then, we provide the container an instance of B as the instance of B the container should use.
+
+## service
+Service is the most crucial function of the container. It returns a service and construct it if needed. The service is in form of a shared_ptr. the template parameter is simply the type of the service you ask for.
+You can use it this way :
+
+        auto myA = container->service<A>(); // I just got a fully constructed A!
+
+## callback
+Callback is used to provide the container a callback needed to construct a specific service. Callback can only be used for a service not considered as "Single". Providing a callback for a service that only have one instance within the container does not make sense. The callback must receive the dependency the service need and must return a shared_ptr of your service. 
+You can use it this way : 
+
+    // D  will now be constructed using this callback.
+    container->callback<D>([](std::shared_ptr<B> b, std::shared_ptr<A> a) {
+        cout << "a D is built" << endl;
+        return make_shared<D>(b, a);
+    });
+
+    // This will produce "a D is built" in the console
+    auto theD = container->service<D>();
+
+## ini
+Init is there only to setup the container. It usually serves to call `instance` in the right order for each single service. It does nothing by default.
+You can use it this way : 
+    
+    // MyContainer is simply a class extending Container
+    void MyContainer::init()
+    {
+        instance<A>(make_shared<A>(8));
+        instance<B>();
+    }
+
+And... that's all folks! If you survived this tutorial, you earned my gratitude! As you could see, using the container is easy and can save you a lot of trouble.
