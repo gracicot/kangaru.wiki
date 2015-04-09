@@ -5,6 +5,7 @@ The container is the central piece of the library, it's where the magic is done.
 You could see a simplified header as this:
 
     struct Container {
+        template<typename T>
         void instance(std::shared_ptr<T> service = nullptr);
 
         template<typename T>
