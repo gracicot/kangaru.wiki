@@ -50,7 +50,7 @@ You can use it this way :
     // This will produce "a D is built" in the console
     auto theD = container->service<D>();
 
-## ini
+## init
 Init is there only to setup the container. It usually serves to call `instance` in the right order for each single service. It does nothing by default.
 You can use it this way : 
     
