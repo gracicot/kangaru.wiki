@@ -62,4 +62,15 @@ You can use it this way :
         instance<B>();
     }
 
+## make_container
+Make container is not a member method of the container. It just serves as a factory function to build and call init properly. 
+You can use it this way : 
+
+    auto container = make_container();
+
+You can also use it to get the container of your type :
+
+    // MyContainer is a class extending Container
+    auto container = make_container<MyContainer>();
+
 And... that's all folks! If you survived this tutorial, you earned my gratitude! As you could see, using the container is easy and can save you a lot of trouble.
