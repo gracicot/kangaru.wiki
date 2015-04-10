@@ -42,14 +42,14 @@ You can use it this way :
 Callback is used to provide the container a callback needed to construct a specific service. Callback can only be used for a service not considered as "Single". Providing a callback for a service that only have one instance within the container does not make sense. The callback must receive the dependency the service need and must return a shared_ptr of your service. 
 You can use it this way : 
 
-    // D  will now be constructed using this callback.
-    container->callback<D>([](std::shared_ptr<B> b, std::shared_ptr<A> a) {
-        cout << "a D is built" << endl;
-        return make_shared<D>(b, a);
+    // E  will now be constructed using this callback.
+    container->callback<E>([](shared_ptr<B> b, shared_ptr<A> a) {
+        cout << "a E is built" << endl;
+        return make_shared<E>(b, a);
     });
 
-    // This will produce "a D is built" in the console
-    auto theD = container->service<D>();
+    // This will produce "a E is built" in the console
+    auto theE = container->service<E>();
 
 ## init
 Init is there only to setup the container. It usually serves to call `instance` in the right order for each single service. It does nothing by default.
