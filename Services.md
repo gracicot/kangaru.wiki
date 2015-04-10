@@ -1,4 +1,4 @@
-Every class managed by the container is considered a service, whether it's a "single" class or not.
+Every class managed by the container is considered a service, whether it's a "single" class or not, abstract or concrete. We suggest you have read the `The Container` page before engaging reading this page.
 #### Single services
 Single service are classes that meant to have only once instance within the container. If you want to share an instance of a services across all you application, you should declare it as a "Single". For a single, it's possible to provide the container your own instance.
 #### Non-Single services
