@@ -8,4 +8,4 @@ Getting started with Kangaru is easy. First of all, you need to include the libr
 
 Take note that you will need either to add the header to your include paths or to add it to your project.
 
-To reduce possible name conflicts, every declarations are made in the namespace kgr. Additionnaly, the namespace kgr is containing the namespace detail which contains implementation detail.
+To reduce possible name conflicts, every declarations are made in the namespace `kgr`. Additionnaly, the namespace kgr is containing the namespace detail which contains implementation detail.
