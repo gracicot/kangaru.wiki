@@ -32,13 +32,14 @@ Or this way:
         template<> struct Service<A> : Dependency<B, C, D> {};
     }
 
-Now that you service A is dependent of let's say the serivce B, you must receive it in your class constructor. The struct A now should look like this:
+Now that you service A is dependent of let's say the serivce B and C, then you must receive them in your class constructor. The struct A now should look like this:
     
     struct A {
-        // A needs B
-        A(shared_ptr<B> b) : b{b} {}
+        // A needs B and C
+        A(shared_ptr<B> b, shared_ptr<C> c) : b{b}, c{c} {}
         
         shared_ptr<B> b;
+        shared_ptr<C> c;
     };
 
 Please note that every service are sent as a shared_ptr. If you don't want your class to be the owner of it's resources, you can take a weak_ptr as it's constructor argument.
