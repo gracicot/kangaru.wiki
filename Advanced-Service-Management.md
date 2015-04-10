@@ -1,4 +1,3 @@
-# Advanced Service Management
 We are assuming here that you have read the other pages. In this page we are talking about advanced method to use Kangaru to manage services
 
 ### Overriding services
