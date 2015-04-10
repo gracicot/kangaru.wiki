@@ -58,7 +58,7 @@ You can use it this way :
     // MyContainer is simply a class extending Container
     void MyContainer::init()
     {
-        instance<A>(make_shared<A>(8));
+        instance(make_shared<A>(8));
         instance<B>();
     }
 
