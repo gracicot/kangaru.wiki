@@ -1,5 +1,3 @@
-# The Container
-
 The container is the central piece of the library, it's where the magic is done. It does not rely on any reflection mechanism of any sort, it's just some template tricks!
 
 You could see a simplified header as this:
