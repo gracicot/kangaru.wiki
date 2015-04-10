@@ -70,7 +70,7 @@ You can use it this way :
 
 You can also use it to get the container of your type :
 
-    // MyContainer is a class extending Container
-    auto container = make_container<MyContainer>();
+    // MyContainer is a class extending Container, calling it's contructor with a int
+    auto container = make_container<MyContainer>(12);
 
 And... that's all folks! If you survived this tutorial, you earned my gratitude! As you could see, using the container is easy and can save you a lot of trouble.
