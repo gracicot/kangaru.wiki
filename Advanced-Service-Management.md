@@ -67,7 +67,7 @@ The ideal way of doing so would be like this:
         weak_ptr<Container> c;
     };
 
-However, if your service is not single, you can keep an instance of the service as a shared_ptr safely, as the container do not need to keep track of the instances.
+However, if your service is not single, you can keep an instance of the service as a shared_ptr safely, as the container do not need to keep track of it's instances.
 
 ### Polymorphic Resolution of the container
 The container can resolve itself in a polymorphic manner. In english, this means that if your container instance is of the type `MyContainer`, it can know this fact and then inject itself as a `MyContainer`. How do you achieve this magic trick? It's as simple as that:
