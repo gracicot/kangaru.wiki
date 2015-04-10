@@ -17,7 +17,7 @@ In order to make a class to become a service, you wont need to modify your class
 
 All you have to do is to declare this struct (in this namespace):
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : NoDependencies {};
     }
 
@@ -25,13 +25,13 @@ You just made it! Now the container knows that struct A is a service, and knows 
 ### Dependencies
 In order to make a service dependent of another service, you have to make your service struct extends from Dependency. Dependency is a variadic template struct that has every dependency as a template argument. You can use it this way:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : Dependency<B> {};
     }
 
 Or this way:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : Dependency<B, C, D> {};
     }
 
@@ -48,7 +48,7 @@ Please note that every service are sent as a shared_ptr. If you don't want your 
 ### Single Services
 Single services are really useful and it's the container's main purpose. You can make a single service simply be making your service struct extends from Single. Here's an example:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : NoDependencies, Single {};
     }
 
@@ -62,14 +62,14 @@ Now every instances returned by the container is the same. You can test it like 
 ### Overriding services
 Sometime you will want to override services to change the child class of a service used by your application or change the behaviour of an existing code. The container allow polymorphic resultion of a service instance. Note that this feature is exclusive to Single services, as it deals with instances. You can make a service overriding another by making your service struct extending Overrides:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : NoDependencies, Single {};
         template<> struct Service<B> : NoDependencies, Overrides<A> {};
     }
 
 You can override any number of service:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : NoDependencies, Single {};
         template<> struct Service<B> : NoDependencies, Overrides<A, C, Y> {};
     }
@@ -99,7 +99,7 @@ Be careful if you have multiple services overriding each other, as you can cance
 ### Container Aware services
 Sometimes, there's services that must manage other services. That's why the container can inject itself as a dependency. You can make a container aware service like this:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : Dependency<Container> {};
     }
 
@@ -131,7 +131,7 @@ However, if your service is not single, you can keep an instance of the service 
 ### Polymorphic Resolution of the container
 The container can resolve itself in a polymorphic manner. In english, this means that if your container instance is of the type `MyContainer`, it can know this fact and then inject itself as a `MyContainer`. How do you achieve this magic trick? It's as simple as that:
 
-    namespace sioc {
+    namespace kgr {
         template<> struct Service<A> : Dependency<MyContainer> {};
     }
 
@@ -144,4 +144,4 @@ The dependency is `MyContainer`, so the Container will try to convert itself int
         }
     };
 
-If you survived this tutorial/documentation, then you are good! You can use SIOC with all of it's potential!
+If you survived this tutorial/documentation, then you are good! You can use Kangaru with all of it's potential!
