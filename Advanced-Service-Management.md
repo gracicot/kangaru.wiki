@@ -1,7 +1,7 @@
 We are assuming here that you have read the other pages. In this page we are talking about advanced method to use Kangaru to manage services
 
 ### Overriding services
-Sometime you will want to override services to change the child class of a service used by your application or change the behaviour of an existing code. The container allow polymorphic resultion of a service instance. Note that this feature is exclusive to Single services, as it deals with instances. You can make a service overriding another by making your service struct extending Overrides:
+Sometime you will want to override services to change the child class of a service used by your application or change the behaviour of an existing code. The container allow polymorphic resolution of a service instance. Note that this feature is exclusive to Single services, as it deals with instances. You can make a service overriding another by making your service struct extending Overrides:
 
     namespace kgr {
         template<> struct Service<A> : NoDependencies, Single {};
