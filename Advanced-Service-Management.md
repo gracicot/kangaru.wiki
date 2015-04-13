@@ -80,9 +80,12 @@ The dependency is `MyContainer`, so the Container will try to convert itself int
     
     struct A {
         // A needs MyContainer
-        A(weak_ptr<MyContainer> c) : c{c} {
+        A(shared_ptr<MyContainer> c) : c{c} {
             c->make_potato(); // You can call methods of the MyContainer.
         }
+        
+        // Our service is not Single, it's okay to keep the container as a shared_ptr
+        shared_ptr<MyContainer> c;
     };
 
 If you survived this tutorial/documentation, then you are good! You can use Kangaru with all of it's potential!
