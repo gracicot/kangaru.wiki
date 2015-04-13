@@ -76,7 +76,7 @@ The container can resolve itself in a polymorphic manner. In english, this means
         template<> struct Service<A> : Dependency<MyContainer> {};
     }
 
-The dependency is `MyContainer`, so the Container will try to convert itself into a `MyContainer` and then inject it's instance into the service. Please note that if the conversion fail, it will inject a nullptr. Your service will now look like this
+The dependency is `MyContainer`, so the Container will try to convert itself into a `MyContainer` and then inject its instance into the service. Please note that if the conversion fail, it will inject a nullptr. Your service will now look like this
     
     struct A {
         // A needs MyContainer
