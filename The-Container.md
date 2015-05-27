@@ -26,7 +26,7 @@ Instance basically register an instance of a class configured as "Single". As yo
 You can use it this way :
 
     container->instance<A>();
-    container->instance<B>(make_shared<B>(42));
+    container->instance(make_shared<B>(42));
 
 Here we ask the container to construct and register the service A. Then, we provide the container an instance of B as the instance of B the container should use.
 
