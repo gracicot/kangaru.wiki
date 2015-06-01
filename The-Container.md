@@ -9,17 +9,21 @@ You could see a simplified header as this:
         template<typename T>
         std::shared_ptr<T> service();
 
+        template<typpename T>
+        auto invoke(T function);
+
         template<typename T>
         void callback(T callback);
 
         virtual void init();
     }
 
-You have four methods at your disposition
+You have five methods at your disposition
 * instance
 * service
 * callback
 * init
+* invoke
 
 ## instance
 Instance basically register an instance of a class configured as "Single". As you can see from the header, you can optionally send it your own instance of the service or, when no instance is sent, the container will instantiate the instance itself. The template parameter is simply the type of your service.
@@ -60,6 +64,15 @@ You can use it this way :
         instance<B>();
     }
 
+## invoke
+The `invoke` method is here to help you call functions that need services as parameter. Let's say we have the service A, B and C and this function:
+
+    int someOperation(shared_ptr<A> a, shared_ptr<B> b, shared_ptr<C> c);
+
+You can make the call to this function easier with the invoke function:
+
+    int result = container->invoke(someOperation);
+
 ## make_container
 Make container is not a member method of the container. It just serves as a factory function to build and call init properly. 
 You can use it this way : 
@@ -70,5 +83,6 @@ You can also use it to get the container of your type :
 
     // MyContainer is a class extending Container, calling it's contructor with a int
     auto container = make_container<MyContainer>(12);
+
 
 And... that's all folks! If you survived this tutorial, you earned my gratitude! As you could see, using the container is easy and can save you a lot of trouble.
