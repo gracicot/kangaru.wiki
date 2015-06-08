@@ -10,4 +10,4 @@ Take note that you will need either to add the header to your include paths or t
 
 To reduce possible name conflicts, every declarations are made in the namespace `kgr`. Additionnaly, the namespace kgr is containing the namespace detail which contains implementation detail.
 
-Please feel comfortable and take a look around: [The Container](https://github.com/gracicot/kangaru/wiki/The-Container), [Services](https://github.com/gracicot/kangaru/wiki/Services), 
+Please feel comfortable and take a look around: [The Container](https://github.com/gracicot/kangaru/wiki/The-Container), [Services](https://github.com/gracicot/kangaru/wiki/Services)
