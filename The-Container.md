@@ -45,7 +45,7 @@ Callback is used to provide the container a callback needed to construct a speci
 You can use it this way : 
 
     // E  will now be constructed using this callback.
-    container->callback<E>([](shared_ptr<B> b, shared_ptr<A> a) {
+    container->callback([](shared_ptr<B> b, shared_ptr<A> a) {
         cout << "a E is built" << endl;
         return make_shared<E>(b, a);
     });
@@ -83,6 +83,3 @@ You can also use it to get the container of your type :
 
     // MyContainer is a class extending Container, calling it's contructor with a int
     auto container = make_container<MyContainer>(12);
-
-
-And... that's all folks! If you survived this tutorial, you earned my gratitude! As you could see, using the container is easy and can save you a lot of trouble.
