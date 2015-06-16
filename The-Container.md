@@ -35,7 +35,7 @@ You can use it this way :
 Here we ask the container to construct and register the service A. Then, we provide the container an instance of B as the instance of B the container should use.
 
 ## service
-Service is the most crucial function of the container. It returns a service and construct it if needed. The service is in form of a shared_ptr. the template parameter is simply the type of the service you ask for.
+Service is the most crucial function of the container. It returns a service and construct it if needed. The service is in form of a shared_ptr by default. the template parameter is simply the type of the service you ask for.
 You can use it this way :
 
         auto myA = container->service<A>(); // I just got a fully constructed A!
