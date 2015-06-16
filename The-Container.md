@@ -73,6 +73,8 @@ You can make the call to this function easier with the invoke function:
 
     int result = container->invoke(someOperation);
 
+As long as the service A, B, and C are configured correctly, the container will call the function `someOperation` with the right set of parameter.
+
 ## make_container
 Make container is not a member method of the container. It just serves as a factory function to build and call init properly. 
 You can use it this way : 
