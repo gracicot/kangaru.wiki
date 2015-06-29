@@ -45,15 +45,14 @@ Callbacks for non-single service can receive any number of additional parameters
     
     // ...
     
-    auto myA = container->service<A>(string{"the string s"});
+    auto myA = container->service<A>("the string s"s);
     
-Additional parameters with callback only are type strict. In this example, the `string{...}` was required in order to call the right callback. If the parameter is a string, then a string is required, and a char literal wont do it.
+Additional parameters with callback only are type strict. In this example, the `s` at the end of the string was required in order to call the right callback. If the parameter is a string, then a string is required, and a char literal wont do it.
 
     // this won't work
     auto myA = container->service<A>("the string s");
     
 You can define multiple callbacks for a type. You can see this like overloading a function.
-You cannot use callbacks with different values.
 
 If the callback with the right types is not found, the container will throw and exception. Please take in consideration that this should not happen.
 
