@@ -1,3 +1,4 @@
+
 Welcome to our documentation!
 
 #### First, what is kangaru?
@@ -34,11 +35,12 @@ Note that some features of this library are easier to use with macros, and we re
 
 Index
 -----
- * [Services](1.-Services)
- * [Basic usage of the container](2.-The-container)
- * [Override](3.-Override-Services)
- * [Invoke](4.-Invoke)
- * [Injection with setters](5.-Injection-With-Setters)
- * [Writing service definitions from scratch](6.-Writing-service-definitions-from-scratch)
- * [Generic Services](7.-Generic-Services)
- * [Structure for large projects](8.-Structure-for-large-projects)
+ * [Services](section1_services.md)
+ * [Basic usage of the container](section2_container.md)
+ * [Override](section3_override.md)
+ * [Invoke](section4_invoke.md)
+ * [Operator services](section5_operator.md)
+ * [Injection with setters](section6_setters.md)
+ * [Writing service definitions from scratch](section7_definitions.md)
+ * [Generic Services](section8_generic.md)
+ * [Structure for large projects](section9_structure.md)
