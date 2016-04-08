@@ -14,7 +14,7 @@ Getting Started
 
 Getting started with Kangaru is easy. First of all, you need to include the library:
 
-    #include "kangaru.hpp"
+    #include "kangaru/kangaru.hpp"
 
 Take note that you will need to add the header to your include paths.
 
@@ -35,12 +35,12 @@ Note that some features of this library are easier to use with macros, and we re
 
 Index
 -----
- * [Services](section1_services.md)
- * [Basic usage of the container](section2_container.md)
- * [Override](section3_override.md)
- * [Invoke](section4_invoke.md)
- * [Operator services](section5_operator.md)
- * [Injection with setters](section6_setters.md)
- * [Writing service definitions from scratch](section7_definitions.md)
- * [Generic Services](section8_generic.md)
- * [Structure for large projects](section9_structure.md)
+ * [Services](1.-Services)
+ * [Basic usage of the container](2.-The-container)
+ * [Override](3.-Override-Services)
+ * [Invoke](4.-Invoke)
+ * [Operator services](5.-Operator-Services)
+ * [Injection with setters](6.-Injection-With-Setters-(autocall))
+ * [Writing service definitions from scratch](7.-Writing-service-definitions-from-scratch)
+ * [Generic Services](8.-Generic-Services)
+ * [Structure for large projects](9.-Structure-for-large-project)
