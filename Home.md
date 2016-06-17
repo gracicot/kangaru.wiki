@@ -35,7 +35,7 @@ Note that some features of this library are easier to use with macros, and we re
 
 Index
 -----
- * [Services](section1_services.md)
+ * [Services](1.-Services)
  * [Basic usage of the container](section2_container.md)
  * [Override](section3_override.md)
  * [Invoke](section4_invoke.md)
