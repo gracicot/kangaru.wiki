@@ -1,4 +1,3 @@
-
 Welcome to our documentation!
 
 #### First, what is kangaru?
@@ -16,7 +15,7 @@ Getting started with Kangaru is easy. First of all, you need to include the libr
 
     #include "kangaru/kangaru.hpp"
 
-Take note that you will need to add the header to your include paths.
+Take note that you will need to add the library to your include paths.
 
 All declarations are made in the namespace `kgr`. Additionnaly, the namespace `kgr` contains the namespace `detail`, which itself contains implementation details.
 Note that the `detail` namespace is not considered as a part of the API and its content might be subject to changes.
@@ -30,17 +29,18 @@ _Service Definitions_ are classes that contain a service and tell the container 
 
 ### Macros
 
-This library does not make use of macros and does not declare any.
+This library does not make use of macros of macros to prevent multiple inclusion.
+Every macros that starts with `KGR_` is considered reserved.
 Note that some features of this library are easier to use with macros, and we recommend you to use those that are defined in the documentation.
 
 Index
 -----
- * [Services](1.-Services)
- * [Basic usage of the container](2.-The-container)
- * [Override](3.-Override-Services)
- * [Invoke](4.-Invoke)
- * [Operator services](5.-Operator-Services)
- * [Injection with setters](6.-Injection-With-Setters-(autocall))
- * [Writing service definitions from scratch](7.-Writing-service-definitions-from-scratch)
- * [Generic Services](8.-Generic-Services)
- * [Structure for large projects](9.-Structure-for-large-project)
+ * [Services](section1_services.md)
+ * [Basic usage of the container](section2_container.md)
+ * [Override](section3_override.md)
+ * [Invoke](section4_invoke.md)
+ * [Operator services](section5_operator.md)
+ * [Injection with setters](section6_setters.md)
+ * [Writing service definitions from scratch](section7_definitions.md)
+ * [Generic Services](section8_generic.md)
+ * [Structure for large projects](section9_structure.md)
