@@ -40,7 +40,7 @@ Index
  * [Override](section3_override.md)
  * [Invoke](section4_invoke.md)
  * [Operator services](section5_operator.md)
- * [Injection with setters](section6_setters.md)
+ * [AutoCall](section6_autocall.md)
  * [Writing service definitions from scratch](section7_definitions.md)
  * [Generic Services](section8_generic.md)
  * [Structure for large projects](section9_structure.md)
