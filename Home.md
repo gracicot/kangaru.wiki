@@ -13,7 +13,7 @@ Getting Started
 
 Getting started with Kangaru is easy. First of all, you need to include the library:
 
-    #include "kangaru/kangaru.hpp"
+    #include <kangaru/kangaru.hpp>
 
 Take note that you will need to add the library to your include paths.
 
@@ -29,7 +29,7 @@ _Service Definitions_ are classes that contain a service and tell the container 
 
 ### Macros
 
-This library does not make use of macros of macros to prevent multiple inclusion.
+This library make use of macros to prevent multiple inclusion.
 Every macros that starts with `KGR_` is considered reserved.
 Note that some features of this library are easier to use with macros, and we recommend you to use those that are defined in the documentation.
 
