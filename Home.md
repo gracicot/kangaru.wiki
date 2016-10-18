@@ -1,3 +1,4 @@
+
 Welcome to our documentation!
 
 #### First, what is kangaru?
@@ -11,7 +12,7 @@ Indeed, the container does not impose a way to construct, allocate memory, conta
 Getting Started
 ---------------
 
-Getting started with Kangaru is easy. First of all, you need to include the library:
+Getting started with kangaru is easy. First of all, you need to include the library:
 
     #include <kangaru/kangaru.hpp>
 
@@ -25,22 +26,25 @@ Note that the `detail` namespace is not considered as a part of the API and its 
 In this documentation, many classes will be refered as services or service definitions.
 
 _Services_ are classes that are either injected by the container or have other classes as dependencies.
+
 _Service Definitions_ are classes that contain a service and tell the container how this particular service should behave within the container.
 
 ### Macros
 
-This library make use of macros to prevent multiple inclusion.
-Every macros that starts with `KGR_` is considered reserved.
+This library does not make use of macros of macros to prevent multiple inclusion.
+Every macros that starts with `KGR_KANGARU_` is considered reserved.
 Note that some features of this library are easier to use with macros, and we recommend you to use those that are defined in the documentation.
+Macros defined by the library are not part of it's interface.
 
 Index
 -----
- * [Services](1.-Services)
- * [Basic usage of the container](2.-The-container)
- * [Override](3.-Override-Services)
- * [Invoke](4.-Invoke)
- * [Operator services](5.-Operator-Services)
- * [AutoCall](6.-AutoCall)
- * [Writing service definitions from scratch](7.-Writing-service-definitions-from-scratch)
- * [Generic Services](8.-Generic-Services)
- * [Structure for large projects](9.-Structure-for-large-project)
+ * [Services](section1_services.md)
+ * [Basic usage of the container](section2_container.md)
+ * [Override Services](section3_override.md)
+ * [Invoke](section4_invoke.md)
+ * [Operator services](section5_operator.md)
+ * [Autocall](section6_setters.md)
+ * [Custom service definitions](section7_definitions.md)
+ * [Debugging](section8_debug.md)
+ * [Generic Services](section9_generic.md)
+ * [Structure for large projects](section10_structure.md)
