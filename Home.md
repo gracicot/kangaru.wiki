@@ -38,7 +38,7 @@ Macros defined by the library are not part of it's interface.
 
 Index
 -----
- * [Services](section1_services.md)
+ * [Services](01.-Services)
  * [Basic usage of the container](section2_container.md)
  * [Override Services](section3_override.md)
  * [Invoke](section4_invoke.md)
