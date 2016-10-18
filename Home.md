@@ -11,12 +11,28 @@ Indeed, the container does not impose a way to construct, allocate memory, conta
 
 Getting Started
 ---------------
+To install kangaru on a machine, you must create a build directory:
 
-Getting started with kangaru is easy. First of all, you need to include the library:
+    mkdir build
+    cd build
+
+Then use cmake to generate the makefile and install it:
+
+    cmake ..
+    sudo make install
+
+### Adding Include Path
+You must use the `find_package` function: 
+
+    find_package(kangaru REQUIRED)
+    
+And then add the include dirs to your target:
+
+    target_link_libraries(<YOUR TARGET> PUBLIC kangaru)
+    
+Then you can include the library as follow:
 
     #include <kangaru/kangaru.hpp>
-
-Take note that you will need to add the library to your include paths.
 
 All declarations are made in the namespace `kgr`. Additionnaly, the namespace `kgr` contains the namespace `detail`, which itself contains implementation details.
 Note that the `detail` namespace is not considered as a part of the API and its content might be subject to changes.
