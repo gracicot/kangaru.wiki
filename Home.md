@@ -44,7 +44,7 @@ Index
  * [Invoke](04.-Invoke)
  * [Operator services](05.-Operator-Services)
  * [Autocall](06.-AutoCall)
- * [Custom service definitions](07.-Writing-service-definitions-from-scratch)
+ * [Custom service definitions](07.-Custom-service-definitions)
  * [Debugging](08.-Debugging)
  * [Generic Services](09.-Generic-Services)
  * [Structure for large projects](10.-Structure-for-large-projects)
