@@ -1,4 +1,3 @@
-
 Welcome to our documentation!
 
 #### First, what is kangaru?
@@ -11,28 +10,12 @@ Indeed, the container does not impose a way to construct, allocate memory, conta
 
 Getting Started
 ---------------
-To install kangaru on a machine, you must create a build directory:
 
-    mkdir build
-    cd build
-
-Then use cmake to generate the makefile and install it:
-
-    cmake ..
-    sudo make install
-
-### Adding Include Path
-You must use the `find_package` function: 
-
-    find_package(kangaru REQUIRED)
-    
-And then add the include dirs to your target:
-
-    target_link_libraries(<YOUR TARGET> PUBLIC kangaru)
-    
-Then you can include the library as follow:
+Getting started with kangaru is easy. First of all, you need to include the library:
 
     #include <kangaru/kangaru.hpp>
+
+Take note that you will need to add the library to your include paths.
 
 All declarations are made in the namespace `kgr`. Additionnaly, the namespace `kgr` contains the namespace `detail`, which itself contains implementation details.
 Note that the `detail` namespace is not considered as a part of the API and its content might be subject to changes.
@@ -47,7 +30,7 @@ _Service Definitions_ are classes that contain a service and tell the container 
 
 ### Macros
 
-This library does not make use of macros of macros to prevent multiple inclusion.
+This library does not make use of macros to prevent multiple inclusion.
 Every macros that starts with `KGR_KANGARU_` is considered reserved.
 Note that some features of this library are easier to use with macros, and we recommend you to use those that are defined in the documentation.
 
@@ -57,7 +40,7 @@ Macros defined by the library are not part of it's interface.
 
  - MSVC: 2015 update 3 or better
  - GCC: 5.1 or better
- - Clang: 3.7 or better
+ - Clang: 3.5 or better
 
 Index
 -----
