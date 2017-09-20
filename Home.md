@@ -17,7 +17,7 @@ Getting started with kangaru is easy. First of all, you need to include the libr
 
 Take note that you will need to add the library to your include paths.
 
-All declarations are made in the namespace `kgr`. Additionnaly, the namespace `kgr` contains the namespace `detail`, which itself contains implementation details.
+All declarations are made in the namespace `kgr`. Additionally, the namespace `kgr` contains the namespace `detail`, which itself contains implementation details.
 Note that the `detail` namespace is not considered as a part of the API and its content might be subject to changes.
 
 ### Wording
@@ -30,11 +30,11 @@ _Service Definitions_ are classes that contain a service and tell the container 
 
 ### Macros
 
-This library does not make use of macros to prevent multiple inclusion.
+This library does make use of macros to prevent multiple inclusion.
 Every macros that starts with `KGR_KANGARU_` is considered reserved.
 Note that some features of this library are easier to use with macros, and we recommend you to use those that are defined in the documentation.
 
-Macros defined by the library are not part of it's interface.
+Macros defined by this library are not part of it's interface unless specified.
 
 ### Compiler Support
 
