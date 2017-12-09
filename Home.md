@@ -67,21 +67,21 @@ Macros defined by the library are not part of it's interface.
 
 ### Migration Guide
 
-Since many breaking changes has been introduced in `v4.0.0`, we decided to write a [migration guide from the `3.x.y` series to `v4.0.0`](migration_guide_3xy.md).
+Since many breaking changes has been introduced in `v4.0.0`, we decided to write a [migration guide from the `3.x.y` series to `v4.0.0`](Migration-Guide-From-3.x.y-series-to-v4.0.0).
 We also added a compatibility header to make the transition smoother between the two versions.
 
 Index
 -----
- * [Services](section01_services.md)
- * [Invoke](section02_invoke.md)
- * [Polymorphic Services](section03_polymorphic.md)
- * [Managing Containers](section04_container.md)
- * [Supplied services](section05_supplied.md)
- * [Autocall](section06_autocall.md)
- * [Operator services](section07_operator.md)
- * [Custom service definitions](section08_definitions.md)
- * [Advanced Mapping](section09_mapping.md)
- * [Debugging](section10_debug.md)
- * [Generic Services](section11_generic.md)
- * [Structuring projects](section12_structure.md)
- * [API Reference](section13_api_reference.md)
+ * [Services](01.-Services)
+ * [Invoke](02.-Invoke)
+ * [Polymorphic Services](03.-Polymorphic-Services)
+ * [Managing Containers](04.-Managing-Containers)
+ * [Supplied services](05.-Supplied-Services)
+ * [Autocall](06.-Autocall)
+ * [Operator services](07.-Operator-Services)
+ * [Custom service definitions](08.-Custom-Service-Definitions)
+ * [Advanced Mapping](09.-Advanced-Mapping)
+ * [Debugging](10.-Debugging)
+ * [Generic Services](11.-Generic-Services)
+ * [Structuring projects](12.-Structuring-projects)
+ * [API Reference](13.-API-Reference)
