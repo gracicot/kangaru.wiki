@@ -1,6 +1,3 @@
-Intro
-=====
-
 Welcome to our documentation!
 
 #### First, what is kangaru?
