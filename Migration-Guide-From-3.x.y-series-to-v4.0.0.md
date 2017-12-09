@@ -16,7 +16,7 @@ Here's a list of all classes and public aliases that changed:
     AbstractSharedService       --> abstract_shared_service
     AdlMap                      --> (deleted)
     All                         --> all
-    AnyOf                       --> any_of
+    AnyOf                       --> only
     AutoCall                    --> autocall
     AutoCallNoMap               --> autocall
     Container                   --> container
@@ -45,7 +45,7 @@ Here's a list of all classes and public aliases that changed:
     Lazy                        --> lazy
     LazyService                 --> lazy_service
     Map                         --> map_t
-    NoneOf                      --> none_of
+    NoneOf                      --> except
     Overrides                   --> override
     ServiceType                 --> service_type
     Service                     --> service
