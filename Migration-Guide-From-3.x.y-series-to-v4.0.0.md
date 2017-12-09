@@ -1,6 +1,3 @@
-Migration Guide From 3.x.y series to v4.0.0
-===========================================
-
 A lot of changes occured between `3.x.y` series and `4.0.0`.
 Many breaking changes has been introduced, and we want the migration to be as smooth as possible.
 
