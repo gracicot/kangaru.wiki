@@ -29,7 +29,7 @@ Then use cmake to generate the makefile and export the package informations:
 
     $ cmake ..
 
-Tou can then use cmake to find the package and add include paths: 
+You can then use cmake to find the package and add include paths: 
 
     find_package(kangaru REQUIRED)
     target_link_libraries(<YOUR TARGET> PUBLIC kangaru)
