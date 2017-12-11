@@ -57,7 +57,7 @@ This library make use of macros to prevent multiple inclusion.
 Every macros that starts with `KGR_KANGARU_` is considered reserved for implementation.
 Macros defined by the library are not part of it's interface.
 
-Note that some features of this library may be easier to use with macros, especially before C++17. We recommend you to define some for your own usage.
+Note that [some features](06.-Autocall) of this library may be easier to use with macros, especially before C++17. We recommend you to define some for your own usage if you feel the need.
 
 ### Compiler Support
 
