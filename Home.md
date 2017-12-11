@@ -51,13 +51,13 @@ _Services_ are classes that are either injected by the container or have other c
 
 _Service Definitions_ are classes that contain a service and tell the container how this particular service should behave within the container.
 
-### Macros
+### About Macros
 
-This library does not make use of macros to prevent multiple inclusion.
-Every macros that starts with `KGR_KANGARU_` is considered reserved.
-Note that some features of this library are easier to use with macros, and we recommend you to use those that are defined in the documentation.
-
+This library make use of macros to prevent multiple inclusion.
+Every macros that starts with `KGR_KANGARU_` is considered reserved for implementation.
 Macros defined by the library are not part of it's interface.
+
+Note that some features of this library may be easier to use with macros, especially before C++17. We recommend you to define some for your own usage.
 
 ### Compiler Support
 
