@@ -65,6 +65,16 @@ Note that [some features](06.-Autocall) of this library may be easier to use wit
  - GCC: 5.4 or better
  - Clang: 3.6 or better
 
+### Backward Compatibility
+
+In between minor versions, we make our best to remain source compatible and not break any code using kangaru. Our continuous integration tests is our primary mean to guarantee this statement. If a breaking change is introduced in a non-breaking release, please submit an issue and we'll discuss how we can solve this.
+
+Note that we don't recommend forward declaring types from the `kgr` namespace, as we reserve the right to change a type to an alias in minor vesions. Since forward declaring an alias is not a thing in C++, this may create some incompatibility.
+
+In between major versions, we still try our best to make the transition to future version as smooth as possible. To do this, we provide a migration guide to help developpers and we make our best to not break basic usage of the library.
+
+Breaking versions might bump compiler requirements and might also bump language version requirement. Note that when this happen, we are willing to offer support for older versions if there's a demand for it.
+
 ### Migration Guide
 
 Since many breaking changes has been introduced in `v4.0.0`, we decided to write a [migration guide from the `3.x.y` series to `v4.0.0`](Migration-Guide-From-3.x.y-series-to-v4.0.0).
