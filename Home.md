@@ -87,7 +87,7 @@ Index
  * [Polymorphic Services](03.-Polymorphic-Services)
  * [Managing Containers](04.-Managing-Containers)
  * [Supplied services](05.-Supplied-Services)
- * [Autocall](06.-Autowire)
+ * [Autowire](06.-Autowire)
  * [Autocall](07.-Autocall)
  * [Operator services](08.-Operator-Services)
  * [Custom service definitions](09.-Custom-Service-Definitions)
