@@ -15,7 +15,7 @@ The name kangaru comes from the container's feature to inject itself into a serv
 
 Indeed, the container does not impose a way to construct, contain or inject your classes. You are in full control of everything related to the classes of your project.
 
-Control over memory allocation in containers is not yet supported, but is planned: #41. We do use `std::unordered_map` and `std::vector` with the default allocators.
+Control over memory allocation in containers is not yet supported, but is planned: [#41](https://github.com/gracicot/kangaru/issues/41). We do use `std::unordered_map` and `std::vector` with the default allocators.
 
 Getting Started
 ---------------
